@@ -66,17 +66,18 @@ h3{
     color: #1d4d72;
 }
 
-@media screen and (min-width: 800px){
+@media screen and (max-width: 800px){
     .principal{
-    font-size: 60px;
+    font-size: 20px;
     flex-direction: column;
     padding: 50px;
     gap: 30px;
     display: flex;
+    
     }
 
     p{
-    font-size: 50px;
+    font-size: 20px;
     margin-top: 10px;
     }
 
